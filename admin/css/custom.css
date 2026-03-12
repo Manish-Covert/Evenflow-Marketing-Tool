@@ -1,0 +1,94 @@
+.efmrktng-wizard a.img-upld:focus {
+  box-shadow: none;
+  outline: none;
+}
+.efmrktng-wizard .file-upl-div {
+  border: 1px solid #d4d4d4;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 0 0 20px 0;
+  max-width: 500px;
+}
+.efmrktng-wizard table.full-table {
+  width: 100%;
+}
+.efmrktng-wizard tags.tagify {
+  width: 100%;
+  max-width: 500px;
+  background: #fff;
+  border-radius: 3px;
+  border-color: #8c8f94;
+}
+.efmrktng-wizard .file-upl-div img {
+  margin: 0 0 10px 0;
+}
+.efmrktng-wizard a.file-upl {
+  display: inline-block;
+  margin-bottom: 0px;
+}
+.efmrktng-wizard a.file-upl.inline-block {
+  display: inline-block;
+}
+.efmrktng-wizard table#incentive_table td,
+table#incentive_table th {
+  border: 1px solid #d2d2d2;
+  padding: 5px 10px;
+}
+.efmrktng-wizard table#incentive_table input,
+table#incentive_table select {
+  width: 100%;
+}
+.efmrktng-wizard table#incentive_table .wp-editor-container input,
+.efmrktng-wizard table#incentive_table .wp-editor-container select {
+  width: auto;
+}
+.efmrktng-wizard table#system_size_incentive_table td,
+table#system_size_incentive_table th {
+  border: 1px solid #d2d2d2;
+  padding: 5px 10px;
+}
+.efmrktng-wizard table#system_size_incentive_table input,
+table#system_size_incentive_table select {
+  width: 100%;
+}
+.efmrktng-wizard table#system_size_incentive_table .wp-editor-container input,
+.efmrktng-wizard table#system_size_incentive_table .wp-editor-container select {
+  width: auto;
+}
+.solwzd-review {
+  background: #fc8900;
+  padding: 10px;
+  color: #fff;
+}
+.solwzd-review-btn {
+  margin: 0 10px !important;
+}
+.efmrktng-wizard a.sub-tab-active {
+  font-weight: bold;
+}
+.efmrktng-wizard table textarea {
+  width: 100%;
+}
+.efmrktng-wizard .suppliment span {
+  cursor: pointer;
+}
+.efmrktng-wizard .admin-hidden-field {
+  display: none;
+}
+.efmrktng-wizard .sw_select2_tags .select2,
+.efmrktng-wizard .sw_select2_tags select {
+  width: 100% !important;
+  max-width: 500px;
+}
+.efmrktng-wizard .solwzd_country_code {
+  height: 50px !important;
+  border: 1px solid #8c8f94;
+  border-radius: 5px;
+  padding-right: 0px;
+  min-width: auto;
+  width: 84px;
+  padding-left: 84px !important;
+}
+.efmrktng-wizard .iti__flag-container {
+  width: 100%;
+}
